@@ -4,6 +4,7 @@ const Experience = () => {
       title: 'Research Engineer',
       company: 'LY Corporation',
       date: 'Apr 2025 - Present',
+      description: 'Research and Development Team of Privacy-Enhancing Technologies',
     },
     {
       title: "Master's Degree",
