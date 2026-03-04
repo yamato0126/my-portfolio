@@ -1,26 +1,32 @@
 import { GraduationCap } from 'lucide-react'
 
 const Publications = () => {
-  // Journals (empty for now)
-  const journals: { text: string; paperUrl?: string }[] = []
+  // Journals
+  const journals: { text: string; paperUrl?: string }[] = [
+    {
+      text: 'T. Matsumoto, T. Miura, S. Okamura, B. Zolfaghari and N. Yanai, "Quo Vadis Diffusion Model? A Case for Membership Inference Attacks," IEICE Transactions on Information and Systems (2025).',
+      paperUrl: 'https://globals.ieice.org/en_transactions/information/10.1587/transinf.2024ICP0005/_f',
+    },
+  ]
 
   // Conference Papers
   const peerReviewedWithProceedings = [
     {
-      text: 'T. Matsumoto, T. Miura, T. Shibahara, M. Kii, K. Iwahana, O. Saisho and S. Okamura, "Differentially Private Sequential Data Synthesis with Structured State Space Models and Diffusion Models," NeurIPS Safe Generative AI Workshop 2024.',
-      paperUrl: 'https://example.com/paper1',
-    },
-    {
       text: 'Y. Goto, T. Matsumoto, H. Rizk, N. Yanai and H. Yamaguchi, "Privacy-Preserving Taxi-Demand Prediction Using Federated Learning," 2023 IEEE International Conference on Smart Computing (SMARTCOMP), Nashville, TN, USA, 2023, pp. 297-302.',
-      paperUrl: 'https://example.com/paper2',
+      paperUrl: 'https://ieeexplore.ieee.org/abstract/document/10207615/',
     },
     {
       text: 'T. Matsumoto, T. Miura and N. Yanai, "Membership Inference Attacks against Diffusion Models," 2023 IEEE Security and Privacy Workshops (SPW), San Francisco, CA, USA, 2023, pp. 77-83.',
-      paperUrl: 'https://example.com/paper3',
+      paperUrl: 'https://ieeexplore.ieee.org/abstract/document/10188618/',
     },
   ]
 
-  const peerReviewedNoProceedings: { text: string; paperUrl?: string }[] = []
+  const peerReviewedNoProceedings: { text: string; paperUrl?: string }[] = [
+    {
+      text: 'T. Matsumoto, T. Miura, T. Shibahara, M. Kii, K. Iwahana, O. Saisho and S. Okamura, "Differentially Private Sequential Data Synthesis with Structured State Space Models and Diffusion Models," NeurIPS Safe Generative AI Workshop 2024.',
+      paperUrl: 'https://openreview.net/forum?id=ntsBXjkjm7',
+    },
+  ]
 
   const nonPeerReviewed = [
     '松本 知優, 三浦 尭之, 芝原 俊樹, 紀伊 真昇, 岩花 一輝, 税所 修, 岡村 真吾, "構造化状態空間モデルと拡散モデルを用いた差分プライベートな系列データ合成," コンピュータセキュリティシンポジウム2024 (CSS2024).',
