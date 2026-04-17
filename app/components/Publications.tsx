@@ -23,6 +23,10 @@ const Publications = () => {
 
   const peerReviewedNoProceedings: { text: string; paperUrl?: string }[] = [
     {
+      text: 'T. Matsumoto, S. Takakura, S. Takagi and S. Hasegawa, "DPSQL+: A Differentially Private SQL Library with a Minimum Frequency Rule," Theory and Practice of Differential Privacy (TPDP 2026).',
+      paperUrl: 'https://arxiv.org/abs/2602.22699',
+    },
+    {
       text: 'T. Matsumoto, T. Miura, T. Shibahara, M. Kii, K. Iwahana, O. Saisho and S. Okamura, "Differentially Private Sequential Data Synthesis with Structured State Space Models and Diffusion Models," NeurIPS Safe Generative AI Workshop 2024.',
       paperUrl: 'https://openreview.net/forum?id=ntsBXjkjm7',
     },
