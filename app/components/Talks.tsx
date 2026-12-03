@@ -1,7 +1,12 @@
 import { Mic } from 'lucide-react'
 
 const Talks = () => {
-  const talks: { text: string; linkUrl?: string }[] = []
+  const talks: { text: string; linkUrl?: string }[] = [
+    {
+      text: 'Sample Talk: Privacy and Machine Learning, Example Conference, 2026.',
+      linkUrl: 'https://example.com',
+    },
+  ]
 
   return (
     <section id="talks" className="py-16">
