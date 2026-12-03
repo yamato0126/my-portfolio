@@ -3,7 +3,11 @@ import { Mic } from 'lucide-react'
 const Talks = () => {
   const talks: { text: string; linkUrl?: string }[] = [
     {
-      text: '松本 知優, "連合学習と機密コンピューティング," 第40回人工知能学会全国大会 (JSAI 2026) 企画セッション「機密コンピューティングが切り拓く信頼できるAIの社会基盤」.',
+      text: '松本 知優, "連合学習と機密コンピューティング," Confidential AI Night #1.',
+      linkUrl: 'https://acompany.connpass.com/event/401607/',
+    },
+    {
+      text: '松本 知優, "連合学習と機密コンピューティング," 第40回人工知能学会全国大会 (JSAI2026) 企画セッション「機密コンピューティングが切り拓く信頼できるAIの社会基盤」.',
       linkUrl: 'https://speakerdeck.com/lycorptech_jp/20260615a',
     },
   ]
