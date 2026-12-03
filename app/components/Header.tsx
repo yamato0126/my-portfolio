@@ -10,6 +10,7 @@ const Header = () => {
           <Link href="#about" className="hover:text-[#DDA853]">About</Link>
           <Link href="#experience" className="hover:text-[#DDA853]">Experience</Link>
           <Link href="#publications" className="hover:text-[#DDA853]">Publications</Link>
+          <Link href="#talks" className="hover:text-[#DDA853]">Talks</Link>
           <Link href="#awards" className="hover:text-[#DDA853]">Awards</Link>
           <Link href="#qualifications" className="hover:text-[#DDA853]">Qualifications</Link>
           <Link href="#links" className="hover:text-[#DDA853]">Links</Link>
